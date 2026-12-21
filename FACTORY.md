@@ -59,7 +59,7 @@ There was a stopping rule too: five blocking verdicts on the same item, or one i
 
 ## What failed
 
-Docker inside the seat sandbox never worked. `band` returned "Command denied by sandbox", sockets were blocked, and Docker was unavailable there. The CI worker took that work. Migration checks ran socket-free through the real request handlers, and those checks ran.
+Docker inside the seat sandbox never worked. `band` returned "Command denied by sandbox", sockets were blocked, and Docker was unavailable there. The CI worker took that work. Migration checks ran socket-free through the real request handlers.
 
 The task board was dead on arrival. Every seat hit the same approval rejection. Room messages plus the lead's ledger replaced it.
 
