@@ -1,0 +1,15 @@
+{
+  "workspace": "/home/ada/dark-factory-run/exposure-01",
+  "sessions": 3,
+  "models": {
+    "gpt-6.2-sol": {
+      "input": 404333,
+      "cache_write": 0,
+      "cache_read": 42155008,
+      "output": 249065,
+      "first": "2026-12-19T20:27:06.676Z",
+      "last": "2026-12-19T21:04:53.505Z",
+      "sessions": 3
+    }
+  }
+}
