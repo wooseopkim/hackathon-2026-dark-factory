@@ -1,5 +1,5 @@
 {
-  "workspace": "/home/ada/dark-factory-run/exposure-01",
+  "workspace": "exposure-01",
   "sessions": 3,
   "models": {
     "gpt-6.2-sol": {

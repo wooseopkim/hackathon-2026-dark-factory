@@ -4,7 +4,7 @@ From this directory, build and start the service with Docker.
 
 ```sh
 docker build -t exposure-stage-2 . &&
-docker run --name exposure-stage-2 --init -e PORT=8080 -p 8080:8080 \
+docker run --name exposure-stage-2 --init -e PORT=8080 -p 127.0.0.1:8080:8080 \
   -v exposure-stage-2-data:/var/lib/exposure exposure-stage-2
 ```
 
